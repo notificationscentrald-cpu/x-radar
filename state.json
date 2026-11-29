@@ -1,7 +1,5 @@
 {
  "seen": {
-  "2126033123721052454": 1795725227.5725484,
-  "2126041304421323256": 1795725236.9596558,
   "2115574970134741011": 1795745307.162907,
   "2125844722510160135": 1795745308.2877424,
   "2125970755728929216": 1795745309.6142952,
@@ -123,7 +121,12 @@
   "2126764139125121102": 1795979332.996286,
   "2126961099807363551": 1795979334.5476868,
   "2126981348238012630": 1795979335.820389,
-  "2126811796338307389": 1795979336.7803998
+  "2126811796338307389": 1795979336.7803998,
+  "2127157403456036996": 1795994500.4923115,
+  "2127154092732805368": 1795994501.5747275,
+  "2127162313191072157": 1795994502.4422195,
+  "2127164991484624978": 1795994503.5126114,
+  "2127153910981042627": 1795994504.643797
  },
  "pool": {
   "2112976704197009533": {
@@ -637,22 +640,6 @@
    "x_factor": 8.0,
    "per_hour": 9065,
    "ts": 1795780853.4829028
-  },
-  "2126033123721052454": {
-   "id": "2126033123721052454",
-   "url": "https://x.com/cumulo_autumn/status/2126033123721052454",
-   "text": "Introducing Palcade: a platform where anyone can easily build and play multiplayer browser games.\n\n- Native support for voice chat, online matches & more multiplayer features\n- Bring the AI you already use, like Claude Code or Codex\n- Services like Tripo and ElevenLabs for creating game assets, all in one place\n- Publish and share your games, playable right in the browser\n- Play and build games with Pal, your AI agent\n\nOur closed beta starts today! Join the waitlist 👇",
-   "user": "cumulo_autumn",
-   "followers": 28689,
-   "views": 1611,
-   "likes": 48,
-   "reposts": 17,
-   "replies": 5,
-   "bookmarks": 8,
-   "age_h": 1.2,
-   "x_factor": 0.1,
-   "per_hour": 1303,
-   "ts": 1795725219.4018624
   },
   "2125782960926536154": {
    "id": "2125782960926536154",
@@ -8429,11 +8416,26 @@
    "x_factor": 8.3,
    "per_hour": 1133,
    "ts": 1795979313.6257076
+  },
+  "2127153910981042627": {
+   "id": "2127153910981042627",
+   "url": "https://x.com/e1genqq/status/2127153910981042627",
+   "text": "HOLY F*CK, animation design studio in 20 repos.\n\n20 free GitHub tools with Opus 5.5.\n\nCels. Sprites. Rigs. Shaders. Transitions.\n\n01 OpenToonz → Animate drawn cels.\nhttps://t.co/T4uupQU95a\n\n02 Synfig → Rig vector cutouts.\nhttps://t.co/PwhRqQ1vW3\n\n03 Pencil2D → Onion-skin hand drawings.\nhttps://t.co/PCG8dl58Jr\n\n04 Krita → Paint animation frames.\nhttps://t.co/feNvEtdOGw\n\n05 Pixelorama → Loop pixel sprites.\nhttps://t.co/mh0lG0yw4f\n\n06 LibreSprite → Build sprite sheets.\nhttps://t.co/7GF1hLAy9A\n\n07 Glaxnimate → Animate vector paths.\nhttps://t.co/CerhRvPZ0R\n\n08 mo.js → Choreograph shape bursts.\nhttps://t.co/KWW4tOQafP\n\n09 Popmotion → Tune spring motion.\nhttps://t.co/8vgv7yVFT0\n\n10 Scene.js → Sequence CSS keyframes.\nhttps://t.co/89VM6MlLqe\n\n11 KUTE.js → Morph SVG paths.\nhttps://t.co/u5LSSFW9fG\n\n12 lax.js → Drive scroll animations.\nhttps://t.co/McAioCiudJ\n\n13 Pts → Animate geometric forms.\nhttps://t.co/wuhpUG9AJu\n\n14 canvas-sketch → Loop generative sketches.\nhttps://t.co/KLwtMmKRAP\n\n15 regl → Animate GPU particles.\nhttps://t.co/YbXeXTQ9Bb\n\n16 OGL → Render WebGL scenes.\nhttps://t.co/lm2sscP61w\n\n17 PlayCanvas → Blend character animations.\nhttps://t.co/PDZmwCyAEC\n\n18 A-Frame → Animate spatial scenes.\nhttps://t.co/BtVf7KcEX0\n\n19 dotLottie Web → Play vector loops.\nhttps://t.co/XV9tcToGQo\n\n20 GL Transitions → Build shader transitions.\nhttps://t.co/Z5kZzXdbJy\n\nSketch → rig → tween → shade → render.\n\nBookmark this. Go build something worth watching ↓",
+   "user": "e1genqq",
+   "followers": 5658,
+   "views": 1920,
+   "likes": 22,
+   "reposts": 6,
+   "replies": 3,
+   "bookmarks": 45,
+   "age_h": 1.8,
+   "x_factor": 0.3,
+   "per_hour": 1062,
+   "ts": 1795994491.3158417
   }
  },
  "last_run": 1795979336.7804139,
  "sent": {
-  "2126033123721052454": 1795725236.05216,
   "2125844722510160135": 1795745308.6831567,
   "2125900496091398560": 1795745311.1426334,
   "2123673320671625562": 1795745316.959976,
@@ -8466,20 +8468,21 @@
   "2127074961894379750": 1795974356.1255841,
   "2127087693633106047": 1795974365.7213717,
   "2126764139125121102": 1795979333.437224,
-  "2126961099807363551": 1795979334.9728594
+  "2126961099807363551": 1795979334.9728594,
+  "2127153910981042627": 1795994512.1323118
  },
  "reply_seen": {
   "2127089918421930275": 1795974304.1312387
  },
- "reply_last_run": 1795974312.4315774,
- "fresh_last_run": 1795974365.7213826,
+ "reply_last_run": 1795994484.2556825,
+ "fresh_last_run": 1795994512.132322,
  "reply_day": {
   "date": "2026-11-12",
   "count": 8
  },
  "reply_day_active": {
   "date": "2026-11-29",
-  "count": 5
+  "count": 6
  },
  "toad_day": {
   "date": "2026-11-29",
@@ -8487,11 +8490,6 @@
   "remake": 3
  },
  "toad_seen": {
-  "2126036308707455030": 1795725267.4938788,
-  "2092365834983219575": 1795725275.5993986,
-  "2102590299545698587": 1795725276.9276938,
-  "2102694888689012988": 1795725278.4049127,
-  "2125758752024318182": 1795725279.39318,
   "2126411148584968475": 1795815991.6862025,
   "2126410286420684898": 1795816000.6952019,
   "2066858351573794997": 1795816009.2056441,
@@ -8506,19 +8504,16 @@
   "2127076882986447075": 1795974397.4405003,
   "2126851116604297313": 1795974406.7508326,
   "2095532787893961051": 1795974408.189284,
-  "2114688198542864717": 1795974409.971411
+  "2114688198542864717": 1795974409.971411,
+  "2127160045473296600": 1795994545.151407
  },
- "toad_last_run": 1795974410.6031725,
+ "toad_last_run": 1795994545.151432,
  "bear_day": {
   "date": "2026-11-29",
-  "reply": 0,
+  "reply": 1,
   "remake": 3
  },
  "bear_seen": {
-  "2126034792424919200": 1795725311.550882,
-  "2124484249638363577": 1795725319.7856817,
-  "2122800222799818861": 1795725321.2359776,
-  "2125786704519045120": 1795725322.7170343,
   "2123858210826453147": 1795816040.6011412,
   "2124559033264963780": 1795816041.576965,
   "2125831103193960452": 1795816043.235304,
@@ -8532,13 +8527,10 @@
   "2126928421553066416": 1795974439.8987541,
   "2125691974611280035": 1795974441.5436368,
   "2126303677740875874": 1795974443.1852076,
-  "2126757379916353939": 1795974444.5428336
+  "2126757379916353939": 1795974444.5428336,
+  "2127165638128889890": 1795994575.6534345
  },
  "bear_sent": {
-  "2126034792424919200": 1795725318.8253984,
-  "2124484249638363577": 1795725320.330696,
-  "2122800222799818861": 1795725321.754072,
-  "2125786704519045120": 1795725323.2985911,
   "2124559033264963780": 1795816042.2229283,
   "2126348810129457558": 1795816045.0738616,
   "2126175289369935988": 1795836919.7382472,
@@ -8547,14 +8539,11 @@
   "2092365474038255823": 1795897641.9850721,
   "2126928421553066416": 1795974440.6626782,
   "2125691974611280035": 1795974442.1890736,
-  "2126757379916353939": 1795974445.2432802
+  "2126757379916353939": 1795974445.2432802,
+  "2127165638128889890": 1795994582.759332
  },
- "bear_last_run": 1795974445.2432945,
+ "bear_last_run": 1795994582.759351,
  "toad_sent": {
-  "2126036308707455030": 1795725274.7741995,
-  "2092365834983219575": 1795725276.0911217,
-  "2102590299545698587": 1795725277.436804,
-  "2125758752024318182": 1795725279.9320793,
   "2126411148584968475": 1795815999.700635,
   "2126410286420684898": 1795816008.351514,
   "2093452737857867831": 1795816010.9298203,
