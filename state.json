@@ -79,7 +79,11 @@
   "2129996043899076660": 1796735089.9202275,
   "2130000365273678190": 1796735091.1049535,
   "2130024368692748789": 1796735092.4172847,
-  "2130023813169705460": 1796735093.8841734
+  "2130023813169705460": 1796735093.8841734,
+  "2130387363301879969": 1796759715.5496373,
+  "2130377663445684590": 1796759723.964718,
+  "2130362148463235554": 1796759732.7200878,
+  "2130361362824167559": 1796759741.3232632
  },
  "pool": {
   "2087121687632322746": {
@@ -5537,6 +5541,70 @@
    "x_factor": 112.2,
    "per_hour": 535,
    "ts": 1796735088.7109253
+  },
+  "2130387363301879969": {
+   "id": "2130387363301879969",
+   "url": "https://x.com/fofrAI/status/2130387363301879969",
+   "text": "You can use Neon plus Nano Banana 3 to make sprites for games from a reference image. Here's a prompt to make an app that does that:\n\n> Build a fast, simple, finessed web app showcasing Nano Banana 3 (gemini-nano-banana-3) native 4-channel RGBA transparency (response_format.background: 'transparent', mime_type: 'image/png') and multi-frame character consistency. Let people upload any photo as the basis of the sprite. Tuck a few fresh, non-cliche examples behind an Examples drawer, not the main nav. Allow users to pick a view (platformer, isometric, top-down) and an action (\"jump\"), generate a crisp transparent multi-frame sprite sheet in parallel, test it on a clean interactive canvas (no game graphics or scenery), and export the transparent PNG sheet plus JSON atlas.",
+   "user": "fofrAI",
+   "followers": 95399,
+   "views": 1571,
+   "likes": 68,
+   "reposts": 5,
+   "replies": 3,
+   "bookmarks": 45,
+   "age_h": 0.2,
+   "x_factor": 0.0,
+   "per_hour": 6284,
+   "ts": 1796759714.373793
+  },
+  "2130377663445684590": {
+   "id": "2130377663445684590",
+   "url": "https://x.com/martin_casado/status/2130377663445684590",
+   "text": "For me, Atlas was the \"opus 4.5\" of 3D. The moment when novel view synthesis felt solved. \n\nIncredible news that it will be open sourced. And the full technical writeup is public. \n\nAmazing job to the team. 🙇‍♂️",
+   "user": "martin_casado",
+   "followers": 105592,
+   "views": 5216,
+   "likes": 85,
+   "reposts": 10,
+   "replies": 5,
+   "bookmarks": 20,
+   "age_h": 0.9,
+   "x_factor": 0.0,
+   "per_hour": 6024,
+   "ts": 1796759706.7822316
+  },
+  "2130362148463235554": {
+   "id": "2130362148463235554",
+   "url": "https://x.com/fal/status/2130362148463235554",
+   "text": "fal Agent is now available on the Claude Marketplace.\n\nGenerate and edit images, video, audio and 3D assets with a creative agent powered by @claudeai. https://t.co/yNuUhXOtkF",
+   "user": "fal",
+   "followers": 75979,
+   "views": 4008,
+   "likes": 59,
+   "reposts": 8,
+   "replies": 8,
+   "bookmarks": 18,
+   "age_h": 1.9,
+   "x_factor": 0.1,
+   "per_hour": 2116,
+   "ts": 1796759706.7821934
+  },
+  "2130361362824167559": {
+   "id": "2130361362824167559",
+   "url": "https://x.com/thtbee_/status/2130361362824167559",
+   "text": "Nano Banana 3 is looking pretty good.. it has good taste and looks more natural and less noisy unlike GPT Image 2.6\n\nThere's a iterative loop of image gen with NB3 and Neon to make a 3D build and I'm jaw dropped with the quality.. will be sharing it soon.. https://t.co/ETXCWyYGa2",
+   "user": "thtbee_",
+   "followers": 6387,
+   "views": 2755,
+   "likes": 80,
+   "reposts": 3,
+   "replies": 4,
+   "bookmarks": 10,
+   "age_h": 1.9,
+   "x_factor": 0.4,
+   "per_hour": 1414,
+   "ts": 1796759714.3738396
   }
  },
  "last_run": 1796735093.8841932,
@@ -5561,25 +5629,29 @@
   "2129928851094388986": 1796694593.653694,
   "2129838905730228280": 1796694598.6323733,
   "2129927957837750783": 1796694600.180948,
-  "2130024368692748789": 1796735092.931236
+  "2130024368692748789": 1796735092.931236,
+  "2130387363301879969": 1796759722.932556,
+  "2130377663445684590": 1796759731.6906483,
+  "2130362148463235554": 1796759740.2383845,
+  "2130361362824167559": 1796759756.6199305
  },
  "reply_seen": {
   "2130056475468816777": 1796682004.136641
  },
- "reply_last_run": 1796682011.7503026,
- "fresh_last_run": 1796682069.9022024,
+ "reply_last_run": 1796759699.168928,
+ "fresh_last_run": 1796759756.619946,
  "reply_day": {
   "date": "2026-11-12",
   "count": 8
  },
  "reply_day_active": {
-  "date": "2026-12-07",
-  "count": 5
+  "date": "2026-12-08",
+  "count": 4
  },
  "toad_day": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "reply": 1,
-  "remake": 3
+  "remake": 1
  },
  "toad_seen": {
   "2129292306331193441": 1796502303.4960203,
@@ -5596,13 +5668,18 @@
   "2129939407440605489": 1796682117.369102,
   "2129977154628968626": 1796682119.0683045,
   "2130008191815864408": 1796682119.9056995,
-  "2129713820222488707": 1796682121.544084
+  "2129713820222488707": 1796682121.544084,
+  "2130369459995259317": 1796759788.2797046,
+  "2130245122709147835": 1796759799.025005,
+  "2130107286202765509": 1796759800.9592175,
+  "2130234169938891014": 1796759802.02156,
+  "2130045867105419342": 1796759802.8886356
  },
- "toad_last_run": 1796682122.2081056,
+ "toad_last_run": 1796759802.8886583,
  "bear_day": {
-  "date": "2026-12-07",
-  "reply": 1,
-  "remake": 3
+  "date": "2026-12-08",
+  "reply": 2,
+  "remake": 1
  },
  "bear_seen": {
   "2129282804391227493": 1796502348.75989,
@@ -5623,7 +5700,12 @@
   "2130043456127115616": 1796682170.0976496,
   "2129934608787440087": 1796682178.694635,
   "2129706355871150183": 1796682180.6141953,
-  "2129931897002193391": 1796682182.4688249
+  "2129931897002193391": 1796682182.4688249,
+  "2130371269434765708": 1796759833.1914499,
+  "2130365342224380246": 1796759849.1274529,
+  "2130364714656178640": 1796759857.8181756,
+  "2130348231070818670": 1796759858.802381,
+  "2130234169938891014": 1796759859.821602
  },
  "bear_sent": {
   "2129282804391227493": 1796502359.4811275,
@@ -5641,9 +5723,12 @@
   "2130043456127115616": 1796682177.6244156,
   "2129934608787440087": 1796682179.3912332,
   "2129706355871150183": 1796682181.4226856,
-  "2129931897002193391": 1796682183.1124623
+  "2129931897002193391": 1796682183.1124623,
+  "2130371269434765708": 1796759847.9847884,
+  "2130365342224380246": 1796759856.8536925,
+  "2130234169938891014": 1796759896.6659472
  },
- "bear_last_run": 1796682183.112476,
+ "bear_last_run": 1796759896.665959,
  "toad_sent": {
   "2129292306331193441": 1796502313.872988,
   "2115574970134741011": 1796502315.7564232,
@@ -5657,6 +5742,8 @@
   "2130043267274141811": 1796682116.24911,
   "2129939407440605489": 1796682117.9872847,
   "2130008191815864408": 1796682120.5172546,
-  "2129713820222488707": 1796682122.2080927
+  "2129713820222488707": 1796682122.2080927,
+  "2130369459995259317": 1796759798.0388858,
+  "2130245122709147835": 1796759799.7503338
  }
 }
