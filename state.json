@@ -1,9 +1,5 @@
 {
  "seen": {
-  "2132826749708734900": 1797347223.8413177,
-  "2132826780595798324": 1797347232.7590256,
-  "2132828053256446269": 1797347242.1622238,
-  "2132829045666828777": 1797347251.883714,
   "2132813505036251614": 1797400376.540422,
   "2132882416540983469": 1797400377.5484562,
   "2132890935360950695": 1797400378.9087656,
@@ -144,73 +140,13 @@
   "2133822137370866140": 1797605649.99675,
   "2133599570441740781": 1797605651.0610116,
   "2133607915550556607": 1797605652.2699606,
-  "2133625218887512284": 1797605653.2696512
+  "2133625218887512284": 1797605653.2696512,
+  "2133969831531569224": 1797616430.9518425,
+  "2133970727057416670": 1797616432.1654289,
+  "2133966909196698048": 1797616447.903451,
+  "2133957896555933807": 1797616448.8963277
  },
  "pool": {
-  "2132826749708734900": {
-   "id": "2132826749708734900",
-   "url": "https://x.com/0xtobiet_/status/2132826749708734900",
-   "text": "this is why Anthropic hasn't released Opus 5.6\n\n5 iteration, 18 mechanics with the Astra 6.3 in Three.js all into a single HTML file gets you this in 3 hours https://t.co/J7NtakYO7B",
-   "user": "0xtobiet_",
-   "followers": 11191,
-   "views": 2426,
-   "likes": 92,
-   "reposts": 7,
-   "replies": 50,
-   "bookmarks": 13,
-   "age_h": 1.9,
-   "x_factor": 0.2,
-   "per_hour": 1300,
-   "ts": 1797347214.9792838
-  },
-  "2132826780595798324": {
-   "id": "2132826780595798324",
-   "url": "https://x.com/alex_prompter/status/2132826780595798324",
-   "text": "How to get Claude Opus 5.5 to make launch videos without a video editor\n\nI studied film and edited a movie the New York Times bought, so I'm picky about video. This is the first AI workflow I'd actually ship\n\nStop asking Claude to invent a video from a blank prompt\n\nHere is the 4-phase workflow:\n\nPhase 1 - steal the pacing first\n\nSave 2 or 3 launch videos you like from X, then use them as your reference for pacing, typography, and transitions instead of starting from scratch.\n\nPhase 2 - give Claude a real video tool\n\nUse HyperFrames or Remotion so Claude writes the animation in code and exports a real video file.\n\nPhase 3 - feed it real product pieces\n\nDrop in real screenshots or code from your app. Use https://t.co/Pq0sG8LTrv (a component library) if you don't have an app yet, then paste this prompt:\n\n\"Make a 20-second launch video for [PRODUCT]. Copy the pacing of these references, use only my real screens, and show me a storyboard first.\"\n\nPhase 4 - fix it on paper, then polish\n\nReview the scene-by-scene storyboard before anything renders. Expect the first render to be rough and give specific notes on what to change.\n\nRecord voice notes to give feedback faster.\n\n🔖 Bookmark for later",
-   "user": "alex_prompter",
-   "followers": 286163,
-   "views": 4372,
-   "likes": 33,
-   "reposts": 11,
-   "replies": 9,
-   "bookmarks": 33,
-   "age_h": 1.9,
-   "x_factor": 0.0,
-   "per_hour": 2345,
-   "ts": 1797347214.9793587
-  },
-  "2132828053256446269": {
-   "id": "2132828053256446269",
-   "url": "https://x.com/javpixel_art/status/2132828053256446269",
-   "text": "Introducing \"The Champ\". 🥊\n\nWe are seeing beautiful landscapes and 3D worlds everywhere, but hardly anyone seems to put the same effort into human characters and their animations.\n\nI’m still pushing to make my characters look and move as realistically as possible.\n\nBoth boxers were modeled from scratch, without using any pre-made 3D assets. The animations were created using MetaHuman + CMU.\n\nThe scene was built with GPT-Astra 6.3 + @threejs.",
-   "user": "javpixel_art",
-   "followers": 12496,
-   "views": 4155,
-   "likes": 29,
-   "reposts": 1,
-   "replies": 6,
-   "bookmarks": 12,
-   "age_h": 1.8,
-   "x_factor": 0.3,
-   "per_hour": 2331,
-   "ts": 1797347222.7812731
-  },
-  "2132829045666828777": {
-   "id": "2132829045666828777",
-   "url": "https://x.com/charliejhills/status/2132829045666828777",
-   "text": "GPT 6.3 Astra + 20 free repos = a full creative studio 🔥\n\nHere's every paid tool they replace:\n\n1. Paid agent UI kits → AffectUI\nShows your users what the agent is doing, from tool calls to approvals.\nhttps://t.co/4OCuElei4i\n\n2. Closed coding agents → Codex\nOpenAI's coding agent, open source and running in your terminal.\nhttps://t.co/VHLr9rn8xt\n\n3. Paid workflow add-ons → OpenAI Plugins\nA whole library of ready-made plugins for Codex.\nhttps://t.co/vKLBBJtU4k\n\n4. Stock image subscriptions → imagegen\nYour agent creates and edits images for you.\nhttps://t.co/poyfla1HyR\n\n5. Hiring a mascot animator → Hatch Pet\nTurns character art into a fully animated sprite pet.\nhttps://t.co/qIhoLIoFny\n\n6. Video template packs → Remotion plugin\nYour agent builds the video for you in React.\nhttps://t.co/Y5nE8JF4s7\n\n7. Motion graphics apps → HyperFrames plugin\nWrite a video in HTML and render it straight to MP4.\nhttps://t.co/vnRrvoXkvp\n\n8. AI video tool subscriptions → Sora sample app\nA starter app for building on OpenAI's Sora video API.\nhttps://t.co/ksYOmCHQho\n\n9. Game engine seats → Game Studio\nHelps your agent build and playtest 2D and 3D browser games.\nhttps://t.co/Di3ixF1wZl\n\n10. 3D modelling software → Shap-E\nGenerates 3D objects from a line of text or an image.\nhttps://t.co/Et1ixI1Ong\n\n11. Paid 3D web builders → three.js\nThe JavaScript library 121,000 developers starred for 3D in the browser.\nhttps://t.co/UR38oZl48K\n\n12. Design handoff tools → Figma plugin\nTurns your Figma frames into production code.\nhttps://t.co/1NA3meG0cn\n\n13. Motion design courses → Motion Design Skill\nTiming, easing and Disney's animation principles, written for your agent.\nhttps://t.co/VUXNbhY3GG\n\n14. Paid animation plugins → GSAP\nThe pro animation library is now 100% free, every plugin included.\nhttps://t.co/Hk6Gc3wVt6\n\n15. UI animation tools → Motion\nSmooth animation for React and JavaScript.\nhttps://t.co/iRgOMNYkAH\n\n16. Voiceover subscriptions → Speech skill\nNarration and voiceover from plain text.\nhttps://t.co/7pOc9YVdev\n\n17. Voice demo tools → OpenAI FM\nThe code behind OpenAI's voice demo. Test voices and tones before you ship.\nhttps://t.co/bAivuic3xT\n\n18. Transcription subscriptions → Whisper\nSpeech recognition that runs on your own machine.\nhttps://t.co/FAJ83Lc17w\n\n19. App builder platforms → Apps SDK examples\nExample apps that run right inside ChatGPT.\nhttps://t.co/wlBbFUGlOr\n\n20. Video editing subscriptions → Remotion\nMake real videos with React code.\nhttps://t.co/A5snOMpDf9\n\nBookmark this.",
-   "user": "charliejhills",
-   "followers": 16626,
-   "views": 3202,
-   "likes": 26,
-   "reposts": 9,
-   "replies": 15,
-   "bookmarks": 17,
-   "age_h": 1.7,
-   "x_factor": 0.2,
-   "per_hour": 1865,
-   "ts": 1797347222.7812946
-  },
   "2132904746319024528": {
    "id": "2132904746319024528",
    "url": "https://x.com/BBCNews/status/2132904746319024528",
@@ -8002,14 +7938,42 @@
    "x_factor": 0.0,
    "per_hour": 3361,
    "ts": 1797605602.1788805
+  },
+  "2133970727057416670": {
+   "id": "2133970727057416670",
+   "url": "https://x.com/m4lkxx/status/2133970727057416670",
+   "text": "stop building fitness apps with ugly GIFs until you try this in Claude, Codex or Gemini\n\njust found MoveKit and it's a f*cking goldmine if you're building workout apps...\n\nthey open-sourced a 697-exercise 3D database in 13 languages (with previews + 12 free sample clips) + a keyless MCP server and coding-agent skill (no API key, no signup)\n\ninstall the skill in 1 line:\nnpx skills add movekit-dev/agent-skills\n\nyour agent gets all 697 3D exercises, 16 muscles, 29 equipment types, an SVG muscle map and Expo/Flutter/Swift starters out of the box\n\nfree interactive 3D database: https://t.co/p0dRJDgo2S\nMoveKit (MCP + clean 1080p packs): https://t.co/cuFdQ7WzN6",
+   "user": "m4lkxx",
+   "followers": 13134,
+   "views": 1787,
+   "likes": 40,
+   "reposts": 0,
+   "replies": 2,
+   "bookmarks": 42,
+   "age_h": 0.9,
+   "x_factor": 0.1,
+   "per_hour": 2022,
+   "ts": 1797616423.5228615
+  },
+  "2133957896555933807": {
+   "id": "2133957896555933807",
+   "url": "https://x.com/meta_alchemist/status/2133957896555933807",
+   "text": "it's time to start vibe coding on Kick after this announcement! \n\nwe are live here on Kick, X, and Youtube at the same time as our first multi-stream like this.\n\nbuilding an agentic UGC game engine with Codex, Claude &amp; Gemini, for vibe coded games!\n\nhttps://t.co/2eERYyh9BN",
+   "user": "meta_alchemist",
+   "followers": 74570,
+   "views": 1919,
+   "likes": 15,
+   "reposts": 1,
+   "replies": 5,
+   "bookmarks": 0,
+   "age_h": 1.7,
+   "x_factor": 0.0,
+   "per_hour": 1107,
+   "ts": 1797616423.5229352
   }
  },
  "last_run": 1797605653.2696693,
  "sent": {
-  "2132826749708734900": 1797347231.6068196,
-  "2132826780595798324": 1797347241.150188,
-  "2132828053256446269": 1797347250.932209,
-  "2132829045666828777": 1797347261.565721,
   "2132882416540983469": 1797400378.066285,
   "2132824947965727064": 1797400382.7572627,
   "2132762606930985005": 1797400386.374878,
@@ -8061,7 +8025,9 @@
   "2133693019547140153": 1797581030.2037594,
   "2133534695644184996": 1797581033.598113,
   "2133611052323541323": 1797581035.1058304,
-  "2133659807051587644": 1797605649.105176
+  "2133659807051587644": 1797605649.105176,
+  "2133970727057416670": 1797616446.8906324,
+  "2133957896555933807": 1797616460.23486
  },
  "reply_seen": {
   "2133262380209778980": 1797444649.610695,
@@ -8073,30 +8039,21 @@
   "2133665829916938332": 1797542769.7358851
  },
  "reply_last_run": 1797555143.398838,
- "fresh_last_run": 1797555195.8123968,
+ "fresh_last_run": 1797616460.2348714,
  "reply_day": {
   "date": "2026-11-12",
   "count": 8
  },
  "reply_day_active": {
-  "date": "2026-12-17",
-  "count": 12
+  "date": "2026-12-18",
+  "count": 2
  },
  "toad_day": {
-  "date": "2026-12-17",
-  "reply": 1,
-  "remake": 3
+  "date": "2026-12-18",
+  "reply": 0,
+  "remake": 0
  },
  "toad_seen": {
-  "2132831411661128102": 1797347297.5899732,
-  "2132846591706878140": 1797347298.6154156,
-  "1721905349878599911": 1797347319.8681674,
-  "2128750721440833966": 1797347320.8042116,
-  "2128591120066380204": 1797347321.583256,
-  "2119702301002563900": 1797347322.935831,
-  "2132505943283810779": 1797347323.7641633,
-  "2132591156995469496": 1797347325.443366,
-  "2132508585422737586": 1797347327.2893825,
   "2133247173173408237": 1797444768.3945234,
   "2133248171556106722": 1797444777.6026556,
   "2133239980797440449": 1797444786.5384839,
@@ -8118,16 +8075,13 @@
   "2133404549671170244": 1797528590.0594277,
   "2124484249638363577": 1797542862.8197963
  },
- "toad_last_run": 1797555226.0718913,
+ "toad_last_run": 1797616472.613413,
  "bear_day": {
-  "date": "2026-12-17",
-  "reply": 4,
-  "remake": 3
+  "date": "2026-12-18",
+  "reply": 0,
+  "remake": 0
  },
  "bear_seen": {
-  "2132835067290320965": 1797347368.9605615,
-  "2132554044820562171": 1797347377.8060155,
-  "2132649794707587112": 1797347379.465328,
   "2123361178961457264": 1797444837.4243124,
   "2133178419248603629": 1797444838.431323,
   "2128226149591666716": 1797444839.9865751,
@@ -8147,9 +8101,6 @@
   "2133702748000464936": 1797555265.9480999
  },
  "bear_sent": {
-  "2132835067290320965": 1797347377.011619,
-  "2132554044820562171": 1797347378.489113,
-  "2132649794707587112": 1797347380.137981,
   "2133178419248603629": 1797444839.0849564,
   "2132946906192240709": 1797444844.9965897,
   "2132793530724872584": 1797444846.5788574,
@@ -8162,12 +8113,8 @@
   "2133707996576240067": 1797555264.9985197,
   "2133702748000464936": 1797555273.1089933
  },
- "bear_last_run": 1797555273.1090112,
+ "bear_last_run": 1797616485.0778596,
  "toad_sent": {
-  "2132846591706878140": 1797347319.0115614,
-  "2132505943283810779": 1797347324.3715112,
-  "2132591156995469496": 1797347326.1300178,
-  "2132508585422737586": 1797347327.9911435,
   "2133247173173408237": 1797444776.6353366,
   "2133248171556106722": 1797444785.535774,
   "2133239980797440449": 1797444796.3195918,
