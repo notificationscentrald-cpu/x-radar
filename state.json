@@ -1,9 +1,5 @@
 {
  "seen": {
-  "2133969831531569224": 1797616430.9518425,
-  "2133970727057416670": 1797616432.1654289,
-  "2133966909196698048": 1797616447.903451,
-  "2133957896555933807": 1797616448.8963277,
   "2111131061111726151": 1797656166.763785,
   "2114732913728090178": 1797656168.1246252,
   "2133930505670480043": 1797656169.3382094,
@@ -50,38 +46,6 @@
    "x_factor": 0.2,
    "per_hour": 3068,
    "ts": 1797656121.6122227
-  },
-  "2133970727057416670": {
-   "id": "2133970727057416670",
-   "url": "https://x.com/m4lkxx/status/2133970727057416670",
-   "text": "stop building fitness apps with ugly GIFs until you try this in Claude, Codex or Gemini\n\njust found MoveKit and it's a f*cking goldmine if you're building workout apps...\n\nthey open-sourced a 697-exercise 3D database in 13 languages (with previews + 12 free sample clips) + a keyless MCP server and coding-agent skill (no API key, no signup)\n\ninstall the skill in 1 line:\nnpx skills add movekit-dev/agent-skills\n\nyour agent gets all 697 3D exercises, 16 muscles, 29 equipment types, an SVG muscle map and Expo/Flutter/Swift starters out of the box\n\nfree interactive 3D database: https://t.co/p0dRJDgo2S\nMoveKit (MCP + clean 1080p packs): https://t.co/cuFdQ7WzN6",
-   "user": "m4lkxx",
-   "followers": 13134,
-   "views": 1787,
-   "likes": 40,
-   "reposts": 0,
-   "replies": 2,
-   "bookmarks": 42,
-   "age_h": 0.9,
-   "x_factor": 0.1,
-   "per_hour": 2022,
-   "ts": 1797616423.5228615
-  },
-  "2133957896555933807": {
-   "id": "2133957896555933807",
-   "url": "https://x.com/meta_alchemist/status/2133957896555933807",
-   "text": "it's time to start vibe coding on Kick after this announcement! \n\nwe are live here on Kick, X, and Youtube at the same time as our first multi-stream like this.\n\nbuilding an agentic UGC game engine with Codex, Claude &amp; Gemini, for vibe coded games!\n\nhttps://t.co/2eERYyh9BN",
-   "user": "meta_alchemist",
-   "followers": 74570,
-   "views": 1919,
-   "likes": 15,
-   "reposts": 1,
-   "replies": 5,
-   "bookmarks": 0,
-   "age_h": 1.7,
-   "x_factor": 0.0,
-   "per_hour": 1107,
-   "ts": 1797616423.5229352
   },
   "2134118897267728668": {
    "id": "2134118897267728668",
@@ -1622,8 +1586,6 @@
  },
  "last_run": 1797864872.497771,
  "sent": {
-  "2133970727057416670": 1797616446.8906324,
-  "2133957896555933807": 1797616460.23486,
   "2111131061111726151": 1797656167.1566367,
   "2114732913728090178": 1797656168.4253845,
   "2133873116078125239": 1797656170.6924932,
@@ -1637,7 +1599,7 @@
   "2134029421476811094": 1797629249.7370863
  },
  "reply_last_run": 1797641320.4311626,
- "fresh_last_run": 1797823114.3189735,
+ "fresh_last_run": 1797883499.1297016,
  "reply_day": {
   "date": "2026-11-12",
   "count": 8
@@ -1647,7 +1609,7 @@
   "count": 3
  },
  "toad_day": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "reply": 0,
   "remake": 0
  },
@@ -1660,15 +1622,15 @@
   "2133972355907309693": 1797629308.274282,
   "2134065336618004611": 1797641370.820495
  },
- "toad_last_run": 1797823126.6165159,
+ "toad_last_run": 1797883512.3786051,
  "bear_day": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "reply": 0,
   "remake": 0
  },
  "bear_seen": {},
  "bear_sent": {},
- "bear_last_run": 1797823138.9331694,
+ "bear_last_run": 1797883525.3459466,
  "toad_sent": {
   "2133689897739231709": 1797629304.008216,
   "2133924673519800465": 1797629305.6843784,
