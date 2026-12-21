@@ -1,11 +1,5 @@
 {
  "seen": {
-  "2133707996576240067": 1797555162.0108619,
-  "2133709961196875855": 1797555162.9876766,
-  "2133696963115962707": 1797555170.900141,
-  "2133697034456805695": 1797555171.6324732,
-  "2133717656129683802": 1797555179.799499,
-  "2133717136946151914": 1797555188.084109,
   "2123431013502361979": 1797581018.7979932,
   "2108197098785014109": 1797581019.7252624,
   "2133602480420495552": 1797581020.8106132,
@@ -972,70 +966,6 @@
    "x_factor": 19.5,
    "per_hour": 3225,
    "ts": 1797581017.6428459
-  },
-  "2133709961196875855": {
-   "id": "2133709961196875855",
-   "url": "https://x.com/konemuted/status/2133709961196875855",
-   "text": "xQc made a coffee machine for his vibe coded horror game, and it actually brews coffee😭 https://t.co/1KuFo58NgB",
-   "user": "konemuted",
-   "followers": 1136,
-   "views": 2928,
-   "likes": 31,
-   "reposts": 1,
-   "replies": 1,
-   "bookmarks": 7,
-   "age_h": 1.1,
-   "x_factor": 2.6,
-   "per_hour": 2577,
-   "ts": 1797555161.0039847
-  },
-  "2133697034456805695": {
-   "id": "2133697034456805695",
-   "url": "https://x.com/testingcatalog/status/2133697034456805695",
-   "text": "Voyager has launched Voyager Cloud, a cloud GPU service for AI agents like Claude and Codex to build 3D scenes and games in Blender and Unreal Engine.\n\n> Cloud GPUs let users with less powerful machines offload heavy rendering and processing to Voyager Cloud.  \n\n> According to Voyager, a 288-frame animation took 29.5 minutes to render on one GPU vs 2.7 minutes on 16 GPUs, costing 12 cents more.\n\n> GPUs start at about $0.76 an hour on paid plans.",
-   "user": "testingcatalog",
-   "followers": 89880,
-   "views": 4201,
-   "likes": 22,
-   "reposts": 6,
-   "replies": 8,
-   "bookmarks": 14,
-   "age_h": 2.0,
-   "x_factor": 0.0,
-   "per_hour": 2110,
-   "ts": 1797555153.241305
-  },
-  "2133717656129683802": {
-   "id": "2133717656129683802",
-   "url": "https://x.com/treyscalez/status/2133717656129683802",
-   "text": "these 3d roblox stories are going viral rn on ig \n\nthe creators behind the reels are charging hundreds of dollars for the guide\n\nam giving the guide entirely for free\n\nu r gonna need a pc with a solid gpu to run this though \n\nso ask claude whether or not ur pc can handle it \n\nhere’s your free guide ↓",
-   "user": "treyscalez",
-   "followers": 6328,
-   "views": 1133,
-   "likes": 19,
-   "reposts": 5,
-   "replies": 3,
-   "bookmarks": 14,
-   "age_h": 0.6,
-   "x_factor": 0.2,
-   "per_hour": 1815,
-   "ts": 1797555153.2413287
-  },
-  "2133717136946151914": {
-   "id": "2133717136946151914",
-   "url": "https://x.com/shmopixbzn/status/2133717136946151914",
-   "text": "Blender had a 30-year head start. Three.js caught up in one prompt.\n\nOne weapon, one brief: dragon-scale knife, rainbow-anodised serrated blade, gold finger rings, prismatic effects.\n\nAstra 6.3 (Blender): 49 min, 532K tris\nAstra 6.3 (Three.js): 27 min, 1.49M tris + real-time FX\n\nOne renders a frame. The other runs live in your browser.\n\nBlender loyalists, tell me what I'm missing \n\nWhich one would you put in your game?",
-   "user": "shmopixbzn",
-   "followers": 719,
-   "views": 773,
-   "likes": 12,
-   "reposts": 6,
-   "replies": 8,
-   "bookmarks": 8,
-   "age_h": 0.7,
-   "x_factor": 1.1,
-   "per_hour": 1169,
-   "ts": 1797555161.003977
   },
   "2133649135542636940": {
    "id": "2133649135542636940",
@@ -3728,10 +3658,6 @@
  },
  "last_run": 1797808893.911744,
  "sent": {
-  "2133709961196875855": 1797555170.030525,
-  "2133697034456805695": 1797555178.9018059,
-  "2133717656129683802": 1797555186.964451,
-  "2133717136946151914": 1797555195.812386,
   "2133483783529615777": 1797581026.2835813,
   "2133693019547140153": 1797581030.2037594,
   "2133534695644184996": 1797581033.598113,
@@ -3752,7 +3678,7 @@
   "2134029421476811094": 1797629249.7370863
  },
  "reply_last_run": 1797641320.4311626,
- "fresh_last_run": 1797810759.198882,
+ "fresh_last_run": 1797823114.3189735,
  "reply_day": {
   "date": "2026-11-12",
   "count": 8
@@ -3775,21 +3701,15 @@
   "2133972355907309693": 1797629308.274282,
   "2134065336618004611": 1797641370.820495
  },
- "toad_last_run": 1797810771.3686874,
+ "toad_last_run": 1797823126.6165159,
  "bear_day": {
   "date": "2026-12-20",
   "reply": 0,
   "remake": 0
  },
- "bear_seen": {
-  "2133707996576240067": 1797555257.6305003,
-  "2133702748000464936": 1797555265.9480999
- },
- "bear_sent": {
-  "2133707996576240067": 1797555264.9985197,
-  "2133702748000464936": 1797555273.1089933
- },
- "bear_last_run": 1797810783.5253682,
+ "bear_seen": {},
+ "bear_sent": {},
+ "bear_last_run": 1797823138.9331694,
  "toad_sent": {
   "2133689897739231709": 1797629304.008216,
   "2133924673519800465": 1797629305.6843784,
