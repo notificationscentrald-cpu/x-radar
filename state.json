@@ -5,7 +5,7 @@
  "sent": {},
  "reply_seen": {},
  "reply_last_run": 1797641320.4311626,
- "fresh_last_run": 1798229193.5019333,
+ "fresh_last_run": 1798242986.804454,
  "reply_day": {
   "date": "2026-11-12",
   "count": 8
@@ -20,7 +20,7 @@
   "remake": 0
  },
  "toad_seen": {},
- "toad_last_run": 1798229205.7834628,
+ "toad_last_run": 1798242999.121044,
  "bear_day": {
   "date": "2026-12-25",
   "reply": 0,
@@ -28,6 +28,6 @@
  },
  "bear_seen": {},
  "bear_sent": {},
- "bear_last_run": 1798229218.0498793,
+ "bear_last_run": 1798243011.445049,
  "toad_sent": {}
 }
